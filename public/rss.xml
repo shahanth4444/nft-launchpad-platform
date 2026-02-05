@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>DevBlog - Modern Web Development Insights</title>
+    <link>http://localhost:3000</link>
+    <description>A high-performance blog platform built with Next.js, featuring articles on web development, React, TypeScript, and modern JavaScript.</description>
+    <language>en</language>
+    <lastBuildDate>Wed, 28 Jan 2026 08:42:29 GMT</lastBuildDate>
+    <atom:link href="http://localhost:3000/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Getting Started with Next.js 15</title>
+      <link>http://localhost:3000/posts/getting-started-with-nextjs</link>
+      <description>Learn how to build modern web applications with Next.js 15, the latest version of the popular React framework.</description>
+      <author>Sarah Johnson</author>
+      <pubDate>Mon, 15 Jan 2024 00:00:00 GMT</pubDate>
+      <guid>http://localhost:3000/posts/getting-started-with-nextjs</guid>
+    </item>
+    <item>
+      <title>Mastering TypeScript for React Development</title>
+      <link>http://localhost:3000/posts/mastering-typescript</link>
+      <description>Discover how TypeScript can improve your React development workflow with type safety and better developer experience.</description>
+      <author>Michael Chen</author>
+      <pubDate>Sat, 20 Jan 2024 00:00:00 GMT</pubDate>
+      <guid>http://localhost:3000/posts/mastering-typescript</guid>
+    </item>
+    <item>
+      <title>Tailwind CSS Best Practices for 2024</title>
+      <link>http://localhost:3000/posts/tailwind-css-best-practices</link>
+      <description>Learn the best practices for using Tailwind CSS to build beautiful, maintainable user interfaces.</description>
+      <author>Emily Rodriguez</author>
+      <pubDate>Thu, 25 Jan 2024 00:00:00 GMT</pubDate>
+      <guid>http://localhost:3000/posts/tailwind-css-best-practices</guid>
+    </item>
+    <item>
+      <title>Building Scalable React Applications</title>
+      <link>http://localhost:3000/posts/building-scalable-react-apps</link>
+      <description>Explore architectural patterns and best practices for building large-scale React applications that are maintainable and performant.</description>
+      <author>David Kim</author>
+      <pubDate>Thu, 01 Feb 2024 00:00:00 GMT</pubDate>
+      <guid>http://localhost:3000/posts/building-scalable-react-apps</guid>
+    </item>
+    <item>
+      <title>Modern Web Performance Optimization Techniques</title>
+      <link>http://localhost:3000/posts/web-performance-optimization</link>
+      <description>Deep dive into modern web performance optimization techniques to make your websites blazingly fast.</description>
+      <author>Alex Martinez</author>
+      <pubDate>Mon, 05 Feb 2024 00:00:00 GMT</pubDate>
+      <guid>http://localhost:3000/posts/web-performance-optimization</guid>
+    </item>
+  </channel>
+</rss>

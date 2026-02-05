@@ -1,0 +1,45 @@
+version: '3.8'
+
+services:
+  hardhat-node:
+    build:
+      context: .
+      target: contracts
+    ports:
+      - "8545:8545"
+    environment:
+      - NODE_ENV=development
+    healthcheck:
+      test: [ "CMD", "curl", "-f", "http://localhost:8545" ]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 30s
+    command: npx hardhat node
+    networks:
+      - nft-network
+
+  frontend:
+    build:
+      context: .
+      target: frontend
+    ports:
+      - "3000:3000"
+    environment:
+      - NEXT_PUBLIC_CONTRACT_ADDRESS=${NEXT_PUBLIC_CONTRACT_ADDRESS:-0x5FbDB2315678afecb367f032d93F642f64180aa3}
+      - NEXT_PUBLIC_RPC_URL=http://hardhat-node:8545
+      - NODE_ENV=development
+    depends_on:
+      hardhat-node:
+        condition: service_healthy
+    command: npm run dev
+    networks:
+      - nft-network
+    volumes:
+      - ./frontend:/app/frontend
+      - ./app:/app/app
+      - /app/node_modules
+
+networks:
+  nft-network:
+    driver: bridge

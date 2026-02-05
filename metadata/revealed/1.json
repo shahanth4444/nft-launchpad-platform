@@ -1,0 +1,27 @@
+{
+    "name": "My NFT #1",
+    "description": "A unique generative NFT from the MyNFT Collection with rare traits and attributes.",
+    "image": "ipfs://QmRevealedImageCID/1.png",
+    "attributes": [
+        {
+            "trait_type": "Background",
+            "value": "Cosmic Blue"
+        },
+        {
+            "trait_type": "Body",
+            "value": "Diamond"
+        },
+        {
+            "trait_type": "Eyes",
+            "value": "Laser"
+        },
+        {
+            "trait_type": "Accessory",
+            "value": "Crown"
+        },
+        {
+            "trait_type": "Rarity",
+            "value": "Legendary"
+        }
+    ]
+}

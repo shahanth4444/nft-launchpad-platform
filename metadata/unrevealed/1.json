@@ -1,0 +1,6 @@
+{
+    "name": "My NFT #1",
+    "description": "A unique generative NFT from the MyNFT Collection. This is placeholder metadata that will be revealed after minting.",
+    "image": "ipfs://QmUnrevealedImageCID/placeholder.png",
+    "attributes": []
+}
